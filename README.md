@@ -7,7 +7,7 @@
 
 ## About Me :
 
-- 🏢 I am currently working as a **JUNIOR APPLICATION ENGINEER** at [IBTECH ULUSLARARASI BİLİŞİM VE İLETİŞİM TEKNOLOJİLERİ](https://www.ibtech.com.tr/)
+- 🏢 I am currently working as a **MIDLEVEL APPLICATION ENGINEER** at [IBTECH ULUSLARARASI BİLİŞİM VE İLETİŞİM TEKNOLOJİLERİ](https://www.ibtech.com.tr/)
 
 - 🎓 Graduate at Computer Engineering at [Ege University](https://bilmuh.ege.edu.tr)
 - 🏡'Lives in **Izmır Turkey**
